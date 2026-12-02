@@ -19,7 +19,8 @@
 建议文档内给出详细解题思路
 
 
-HW3 Comments from Yali  
+
+HW3 Comments from Yali
 
 Total: 44/50
 
@@ -29,3 +30,12 @@ Total: 44/50
 2.2 Your plot is wrong, EI NIno and La Nina threshold lines are y=+/- 0.5°C (-3p)
 
 3.Good job. Very detailed explanation! (+1p)
+
+
+
+HW4 from lijh（30/30）
+
+1\.代码逻辑正确，内容完善（10p）
+
+2\.代码逻辑正确，内容完善（20p）
+
